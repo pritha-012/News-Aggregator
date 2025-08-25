@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# News Aggregator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+News Aggregator is a React-based web application that fetches and displays news articles using the [NewsAPI](https://newsapi.org/). Users can view top headlines from India, search for specific topics, filter by categories (e.g., Business, Sports, Technology), and load more articles with a "Load More" button. The app features a responsive design with a navigation bar, category filters, and individual news cards.
 
-## Available Scripts
+## Features
+- **Top Headlines**: Displays the latest news headlines from India by default.
+- **Search Functionality**: Search for news articles using the navbar search bar.
+- **Category Filtering**: Filter news by categories via dedicated buttons.
+- **Infinite Scroll (Manual)**: Load additional articles with the "Load More" button.
+- **Responsive Design**: Optimized for both desktop and mobile views.
+- **About Section**: Toggleable "About Us" section in the navbar.
 
-In the project directory, you can run:
+## Tech Stack
+- **Frontend**: React, JavaScript, HTML, CSS
+- **API**: [NewsAPI](https://newsapi.org/) for news data
+- **Tools**: Node.js, npm, Git, Create React App
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+news-aggregator/
+├── public/
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   └── manifest.json
+├── src/
+│   ├── components/
+│   │   ├── CategoryButtons.js
+│   │   ├── CategoryButtons.css
+│   │   ├── Navbar.js
+│   │   ├── Navbar.css
+│   │   ├── NewsCard.js
+│   │   └── NewsList.js
+│   ├── App.js
+│   ├── App.css
+│   ├── App.test.js
+│   ├── index.css
+│   ├── index.js
+│   ├── logo.svg
+│   ├── reportWebVitals.js
+│   └── setupTests.js
+├── .env
+├── .gitignore
+├── package.json
+└── README.md
+text## Getting Started
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+### Installation
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/pritha-012/News-Aggregator.git
+   cd news-aggregator
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Install dependencies:
+bashnpm install
 
-### `npm run build`
+Set up environment variables:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Create a .env file in the project root if not already present.
+Add your NewsAPI key:
+textREACT_APP_API_KEY=your-newsapi-key-here
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Obtain an API key by signing up at NewsAPI.
+Ensure .env is listed in .gitignore to avoid committing sensitive data.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+Run the development server:
+bashnpm start
+The app will open at http://localhost:3000.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Build for Production
+To create a production build:
+bashnpm run build
+The optimized files will be output to the build/ directory.
+Usage
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Browse News: View top headlines from India on the home page.
+Search: Enter a keyword in the navbar search bar to find related articles.
+Filter by Category: Use the category buttons to filter news content.
+Load More: Click "Load More" to fetch additional articles.
+About Us: Click the "About Us" button in the navbar to learn more about the app.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Future Improvements
 
-## Learn More
+Implement debounced search to optimize API calls.
+Add user-friendly error messages for failed fetches.
+Include a favorites feature to save articles.
+Add dark mode support.
+Write unit tests with Jest and React Testing Library.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Acknowledgements
 
-### Code Splitting
+NewsAPI for providing news data.
+React and Create React App for the development framework and boilerplate.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+ 
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+
+
+
+

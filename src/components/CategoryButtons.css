@@ -1,0 +1,10 @@
+.category-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+.category-buttons button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
